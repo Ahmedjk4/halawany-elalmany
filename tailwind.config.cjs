@@ -1,0 +1,56 @@
+/** @type {import('tailwindcss').Config} */
+
+module.exports = {
+  content: [
+  "./index.html",
+  "./src/*/**/*.{js,ts,jsx,tsx}",
+  "./src/*/*/*.{js,ts,jsx,tsx}",
+],
+variants: {
+  extend: {},
+},
+plugins: [require("daisyui")],
+daisyui: {
+  themes: [
+    {
+      mytheme: {
+        "info": "#001399",
+        "primary": "#191970",
+        "secondary": "#f6d860",
+        "accent": "#37cdbe",
+        "neutral": "#3d4451",
+        "base-100": "#28282B",
+      },
+    },
+    "light",
+    "dark",
+    "cupcake",
+    "bumblebee",
+    "emerald",
+    "corporate",
+    "synthwave",
+    "retro",
+    "cyberpunk",
+    "valentine",
+    "halloween",
+    "garden",
+    "forest",
+    "aqua",
+    "lofi",
+    "pastel",
+    "fantasy",
+    "wireframe",
+    "black",
+    "luxury",
+    "dracula",
+    "cmyk",
+    "autumn",
+    "business",
+    "acid",
+    "lemonade",
+    "night",
+    "coffee",
+    "winter",
+  ],
+},
+};
